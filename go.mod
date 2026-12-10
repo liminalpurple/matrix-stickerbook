@@ -3,12 +3,12 @@ module github.com/liminalpurple/matrix-stickerbook
 go 1.27.1
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.19.0
-	github.com/gomarkdown/markdown v0.0.0-20261206212324-bf64957bfb2a
+	github.com/anthropics/anthropic-sdk-go/v2 v2.20.0
+	github.com/gomarkdown/markdown v0.0.0-20261209150329-4bbc1cd9a4d4
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
-	golang.org/x/image v0.48.0
-	golang.org/x/term v0.48.0
+	golang.org/x/image v0.49.0
+	golang.org/x/term v0.49.0
 	maunium.net/go/mautrix v0.33.0
 )
 
@@ -50,6 +50,6 @@ require (
 	golang.org/x/exp v0.0.0-20261113113407-e3970619a1a4 // indirect
 	golang.org/x/net v0.62.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
-	golang.org/x/sys v0.50.0 // indirect
-	golang.org/x/text v0.44.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )

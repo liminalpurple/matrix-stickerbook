@@ -3,8 +3,8 @@ module github.com/liminalpurple/matrix-stickerbook
 go 1.27.1
 
 require (
-	github.com/anthropics/anthropic-sdk-go/v2 v2.24.0
-	github.com/gomarkdown/markdown v0.0.0-20261217192233-f2869ef1dd94
+	github.com/anthropics/anthropic-sdk-go/v2 v2.25.0
+	github.com/gomarkdown/markdown v0.0.0-20261218202228-63b454c87f4b
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	golang.org/x/image v0.49.0

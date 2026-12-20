@@ -28,8 +28,6 @@ jobs:
           cache: true
 
       - uses: j178/prek-action@v3.1.2
-        env:
-          SKIP: go-get-update
 
   docker:
     name: Build & Push Container

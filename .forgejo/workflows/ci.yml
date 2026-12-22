@@ -27,7 +27,7 @@ jobs:
           go-version: stable
           cache: true
 
-      - uses: j178/prek-action@v3.1.2
+      - uses: j178/prek-action@v3.1.3
 
   docker:
     name: Build & Push Container

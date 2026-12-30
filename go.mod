@@ -4,7 +4,7 @@ go 1.27.1
 
 require (
 	github.com/anthropics/anthropic-sdk-go/v2 v2.27.0
-	github.com/gomarkdown/markdown v0.0.0-20261228213232-bcd27444701f
+	github.com/gomarkdown/markdown v0.0.0-20261229232713-fd222c220a5d
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	golang.org/x/image v0.49.0
